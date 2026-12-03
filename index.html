@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anisha Begum — IT student and aspiring cloud and network professional." />
+  <title>Anisha Begum | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">AB<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+        <h1>Hi, I'm <span>Anisha</span>.<br>Building my place in tech.</h1>
+        <p class="hero-description">B.Tech Information Technology student exploring cloud computing, computer networking and practical web development.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 Chennai, India</span><span>🎓 B.Tech IT · 2024–2028</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative technology illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="card-top"><i></i><i></i><i></i><span>about-me.js</span></div>
+          <pre><code><b>const</b> developer = {
+  name: <em>"Anisha Begum"</em>,
+  focus: [
+    <em>"Cloud & Networking"</em>,
+    <em>"Web Development"</em>
+  ],
+  mindset: <em>"Always learning"</em>,
+  available: <strong>true</strong>
+};</code></pre>
+        </div>
+        <div class="floating-chip chip-one">☁ Cloud</div>
+        <div class="floating-chip chip-two">⌘ Networking</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span>me</span></h2></div>
+      <div class="about-grid">
+        <div class="about-mark">A<span>.</span></div>
+        <div class="about-copy">
+          <h3>Curious mind. Practical learner.</h3>
+          <p>I'm an Information Technology student at Velammal Engineering College. I enjoy learning how technology works behind the scenes and turning concepts into useful projects.</p>
+          <p>I'm currently strengthening my foundations in networking and cloud technologies while continuing to build my web development skills. I value consistency, problem-solving and learning by doing.</p>
+          <div class="quick-facts"><div><b>2024–2028</b><small>B.Tech IT</small></div><div><b>Chennai</b><small>India</small></div><div><b>Curious</b><small>Always learning</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I'M WORKING WITH</p><h2>Skills & <span>tools</span></h2></div>
+      <p class="section-intro">A growing toolkit — built through coursework, guided learning and hands-on practice.</p>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming & Web</h3><p>HTML5 · CSS3 · JavaScript · React basics · Node.js basics</p></article>
+        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud & DevOps</h3><p>AWS fundamentals · Linux · Git · GitHub · Docker · Terraform basics</p></article>
+        <article class="skill-card"><div class="skill-icon">◉</div><h3>Networking</h3><p>Networking fundamentals · TCP/IP · Routing & switching · CCNA learning</p></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Databases & tools</h3><p>MongoDB · SQL fundamentals · VS Code · Postman</p></article>
+      </div>
+      <p class="small-note">Skills are presented as learning areas. Update this section as your experience grows.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Featured <span>projects</span></h2></div>
+      <p class="section-intro">A few projects that reflect my learning and interest in solving practical problems.</p>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-visual expense"><span>01 / WEB APP</span><div class="mock-window"><div class="mock-bar"></div><div class="mock-total">₹ 12,450<small>Monthly expenses</small></div><div class="mock-lines"><i></i><i></i><i></i></div></div></div>
+          <div class="project-content"><div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div><h3>ExpenseFlow</h3><p>A simple expense tracking dashboard to record spending, organise categories and monitor a monthly budget.</p><button class="text-button project-details" data-title="ExpenseFlow" data-description="A full-stack expense tracker built with React, Node.js, Express and MongoDB. It includes user registration and login, adding and deleting expenses, category tracking, monthly totals and budget balance." data-stack="React · Node.js · Express · MongoDB">View project details ↗</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual cloud"><span>02 / CLOUD & DEVOPS</span><div class="cloud-graphic">☁<div class="cloud-node">↗</div><div class="cloud-node">⌘</div><div class="cloud-node">▣</div></div></div>
+          <div class="project-content"><div class="project-tags"><span>Docker</span><span>GitHub Actions</span><span>Terraform</span></div><h3>Cloud & CI/CD Practice</h3><p>Hands-on learning tasks focused on containerisation, workflow automation and infrastructure as code.</p><button class="text-button project-details" data-title="Cloud & CI/CD Practice" data-description="A learning project exploring Docker, GitHub Actions workflows, container image publishing and Terraform-based infrastructure concepts. Add your repository link when ready." data-stack="Docker · GitHub Actions · GitHub Container Registry · Terraform">View project details ↗</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual eco"><span>03 / CONCEPT PROJECT</span><div class="eco-graphic">♻<small>SMARTER<br>RESOURCE USE</small></div></div>
+          <div class="project-content"><div class="project-tags"><span>Problem solving</span><span>Innovation</span></div><h3>EcoChain</h3><p>A sustainability-focused project concept exploring how technology can support responsible resource use.</p><button class="text-button project-details" data-title="EcoChain" data-description="A sustainability-oriented project concept developed around responsible resource use. Replace this description with your final project scope, your role and the technologies used." data-stack="Project concept · Research · Team collaboration">View project details ↗</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity<br>or an idea? <span>Say hello.</span></h2><p class="contact-copy">I'm open to connecting with people, learning from new experiences and exploring opportunities in technology.</p></div>
+        <div class="contact-links">
+          <a href="mailto:mail.anisha06@gmail.com" class="contact-link"><span>✉</span><div><small>Email</small><b>mail.anisha06@gmail.com</b></div><strong>↗</strong></a>
+          <a href="https://github.com/AnishaBegum" target="_blank" rel="noreferrer" class="contact-link"><span>⌘</span><div><small>GitHub</small><b>https://github.com/AnishaBegum</b></div><strong>↗</strong></a>
+          <a href="https://www.linkedin.com/in/anishabegumm/" target="_blank" rel="noreferrer" class="contact-link"><span>in</span><div><small>LinkedIn</small><b>Connect professionally</b></div><strong>↗</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">AB<span>.</span></a><p>Designed & built with curiosity. © <span id="year"></span> Anisha Begum</p><a href="#home">Back to top ↑</a></div></footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <p class="eyebrow">PROJECT OVERVIEW</p><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-stack" id="modalStack"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
